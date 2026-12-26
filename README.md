@@ -167,3 +167,78 @@ If you use this work, please cite the repository: `https://github.com/TanujaBall
 ⭐ If you find this project useful, consider starring the repo.
 
 </div>
+
+
+## 📸 Screenshots
+
+> G-FUSION is a prototype pipeline. Screenshots below show each module of the app.
+
+### 1. Home / Gene Search
+
+<img src="Screenshot%202026-12-25%20125329.png" width="48%" alt="Home screen with gene search and target selection"/>
+
+*Home screen with gene search and target selection*
+
+### 2. 3D Protein Structure
+
+<img src="Screenshot%202026-12-25%20125523.png" width="48%" alt="3D structure viewer with hotspot mutations"/>
+<img src="Screenshot%202026-12-25%20125622.png" width="48%" alt="Cartoon style"/>
+<img src="Screenshot%202026-12-25%20131144.png" width="48%" alt="Thick style"/>
+<img src="Screenshot%202026-12-25%20125851.png" width="48%" alt="Ball and stick style"/>
+<img src="Screenshot%202026-12-25%20125732.png" width="48%" alt="Thin style"/>
+
+*3D structure viewer with hotspot mutations · Cartoon style · Thick style · Ball and stick style · Thin style*
+
+### 3. Pathway Network
+
+<img src="Screenshot%202026-12-25%20131328.png" width="48%" alt="3D protein-protein interaction network"/>
+<img src="Screenshot%202026-12-25%20131420.png" width="48%" alt="2D interaction network"/>
+<img src="Screenshot%202026-12-25%20131614.png" width="48%" alt="Pathway and interactor table"/>
+
+*3D protein-protein interaction network · 2D interaction network · Pathway and interactor table*
+
+### 4. Expression Profile
+
+<img src="Screenshot%202026-12-25%20131658.png" width="48%" alt="Expression across cancer types"/>
+<img src="Screenshot%202026-12-25%20131731.png" width="48%" alt="Expression heatmap"/>
+<img src="Screenshot%202026-12-25%20131830.png" width="48%" alt="Expression comparison"/>
+
+*Expression across cancer types · Expression heatmap · Expression comparison*
+
+### 5. CRISPR Engine (prototype)
+
+<img src="Screenshot%202026-12-25%20131911.png" width="48%" alt="CRISPR engine inputs"/>
+<img src="Screenshot%202026-12-26%20125022.png" width="48%" alt="Guide RNA cards and ranked table"/>
+<img src="Screenshot%202026-12-26%20125134.png" width="48%" alt="PAM site map and off-target risk"/>
+
+*CRISPR engine inputs · Guide RNA cards and ranked table · PAM site map and off-target risk*
+
+### 6. Drug / Ligand Panel
+
+<img src="Screenshot%202026-12-25%20131956.png" width="48%" alt="Drug search by gene"/>
+<img src="Screenshot%202026-12-25%20132242.png" width="48%" alt="Drug comparison chart"/>
+<img src="Screenshot%202026-12-25%20132343.png" width="48%" alt="Drug library"/>
+<img src="Screenshot%202026-12-25%20132425.png" width="48%" alt="Drug property view"/>
+
+*Drug search by gene · Drug comparison chart · Drug library · Drug property view*
+
+### 7. Structural Dynamics and 5D Visualization
+
+<img src="Screenshot%202026-12-25%20132514.png" width="48%" alt="Flexibility (RMSF) plot"/>
+<img src="Screenshot%202026-12-25%20132606.png" width="48%" alt="Structure quality (RMSD)"/>
+<img src="Screenshot%202026-12-25%20132700.png" width="48%" alt="Radius of gyration"/>
+<img src="Screenshot%202026-12-25%20132835.png" width="48%" alt="5D manifold"/>
+
+*Flexibility (RMSF) plot · Structure quality (RMSD) · Radius of gyration · 5D manifold*
+
+### 8. Databases
+
+<img src="Screenshot%202026-12-25%20133020.png" width="48%" alt="Cancer genomics database panel"/>
+
+*Cancer genomics database panel*
+
+### 9. Summary Report
+
+<img src="Screenshot%202026-12-25%20133112.png" width="48%" alt="Pipeline summary report"/>
+
+*Pipeline summary report*
